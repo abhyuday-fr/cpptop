@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/cpptop.dir/main.cpp.o -o cpptop  -lcurses /usr/lib/x86_64-linux-gnu/libform.so -lstdc++fs 
